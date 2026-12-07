@@ -3,15 +3,15 @@
     <channel>
         <title>JobRelay</title>
         <item>
-            <title>2.0</title>
-            <pubDate>Mon, 07 Dec 2026 17:56:06 -0500</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+            <title>2.0.1</title>
+            <pubDate>Mon, 07 Dec 2026 18:30:33 -0500</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>JobRelay 2.0: self-serve setup, per-person access, send container, Get from NAS, choose NAS folder when sending, encrypted connection export</p>
+            <description><![CDATA[<p>Approving saves the connection file to your Desktop</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.0-19/JobRelay-2.0-19.zip" length="2567861" type="application/octet-stream" sparkle:edSignature="jQkWyTeQ8/wIAzQ4keSZX70qEdEoBqDIyfLbJN2K+3+FzoYjRTMspi13fr+2G2Oi/BZRDrZ20X/FP83/sExXAw=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.0.1-20/JobRelay-2.0.1-20.zip" length="2568924" type="application/octet-stream" sparkle:edSignature="ivwRoV1CSxeQ+LNsLFjHLh3qe1mgmyiheFiQVou9NeXrCLfiFxNkTPprIbx1ASRX38CHrrzY1PWPTbKLh4pBDQ=="/>
         </item>
     </channel>
 </rss>

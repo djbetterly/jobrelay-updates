@@ -4,14 +4,14 @@
         <title>JobRelay</title>
         <item>
             <title>1.4</title>
-            <pubDate>Mon, 07 Dec 2026 16:02:56 -0500</pubDate>
-            <sparkle:version>12</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 16:04:39 -0500</pubDate>
+            <sparkle:version>13</sparkle:version>
             <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<p>Encrypted connection export with optional SSH key; Setup continues where it stopped; Tailscale detection fixed</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v1.4-12/JobRelay-1.4-12.zip" length="2290979" type="application/octet-stream" sparkle:edSignature="mxagH3HJ5BcQfVl9ktyVqir89jerlNG3D9bzasukjx5zobylmolN8KRWu3iNSw8wqMmqJU4OwPaBGqAoLcc8DA=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v1.4-13/JobRelay-1.4-13.zip" length="2290990" type="application/octet-stream" sparkle:edSignature="kF+EOuyuPPr/WWXn3oDUPMcP0V+/SY+G8+Y3qH0AIpp4SLbVkJ++GmBfar5GkuiwtlySPzvoOWMxC5wOxTzDDg=="/>
         </item>
     </channel>
 </rss>

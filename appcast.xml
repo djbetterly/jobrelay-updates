@@ -4,14 +4,14 @@
         <title>JobRelay</title>
         <item>
             <title>1.6</title>
-            <pubDate>Mon, 07 Dec 2026 16:31:50 -0500</pubDate>
-            <sparkle:version>17</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 16:37:08 -0500</pubDate>
+            <sparkle:version>18</sparkle:version>
             <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Get from NAS: collect files from any folders into a download list, then Get. Mount NAS removed.</p>
+            <description><![CDATA[<p>Get from NAS download list; Setup shows Done when finished; Mount NAS removed</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v1.6-17/JobRelay-1.6-17.zip" length="2427495" type="application/octet-stream" sparkle:edSignature="MwVy7jBrNQj5FQr8qclYGZw0krNvonOyU6w7w6RvwTuKBfoI9p7tN3lQCnxJqZujDoMXCFzlIYS305SIleiMDA=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v1.6-18/JobRelay-1.6-18.zip" length="2430969" type="application/octet-stream" sparkle:edSignature="Mcj7ixnt3vFMTe/cb5pWi7r48MD+IT8zUwlTFBEdsXYonOreSG5n+AnqTlTeqNLhyNz0DzwywC1d7ahf+4bqDw=="/>
         </item>
     </channel>
 </rss>

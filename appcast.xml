@@ -3,15 +3,15 @@
     <channel>
         <title>JobRelay</title>
         <item>
-            <title>2.0.1</title>
-            <pubDate>Mon, 07 Dec 2026 18:30:33 -0500</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <title>2.1</title>
+            <pubDate>Mon, 07 Dec 2026 21:22:16 -0500</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Approving saves the connection file to your Desktop</p>
+            <description><![CDATA[<p>Invite links: one-click access requests through the relay Mac's inbox</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.0.1-20/JobRelay-2.0.1-20.zip" length="2568924" type="application/octet-stream" sparkle:edSignature="ivwRoV1CSxeQ+LNsLFjHLh3qe1mgmyiheFiQVou9NeXrCLfiFxNkTPprIbx1ASRX38CHrrzY1PWPTbKLh4pBDQ=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.1-21/JobRelay-2.1-21.zip" length="2689573" type="application/octet-stream" sparkle:edSignature="ZQg/Ax6HS/gJjZWTsoNqUqTOQXkeGq7h4+66596pJbiZsPMGkcuRsqcF5jkd+JWwqBQ56Q/j9jtL28taP/lnAA=="/>
         </item>
     </channel>
 </rss>

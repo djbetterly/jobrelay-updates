@@ -3,15 +3,15 @@
     <channel>
         <title>JobRelay</title>
         <item>
-            <title>2.2</title>
-            <pubDate>Tue, 08 Dec 2026 08:55:08 -0500</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
+            <title>2.2.1</title>
+            <pubDate>Tue, 08 Dec 2026 08:59:50 -0500</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Phone page: browse NAS photos on iPhone and send originals to Dropbox with a share link</p>
+            <description><![CDATA[<p>Phone page: clearer NAS errors; first-connect fix</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.2-24/JobRelay-2.2-24.zip" length="2785781" type="application/octet-stream" sparkle:edSignature="LhMKgSLrmBDSXoTSTczz6qZ/HDfkAVm8DuD8zjcWOMQAt3gdW2koNfSt0gtjCB2Tu1+cTwwP8InNZZiFaGLADQ=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.2.1-25/JobRelay-2.2.1-25.zip" length="2785917" type="application/octet-stream" sparkle:edSignature="FVnpVmPiybLmK7+9PasF/oRC4GujUJYLOUwCffsDhBM6oI3aSPVFXDEOH7NgnNyR2E5PXcXc5Aaeu/jcwwRmDQ=="/>
         </item>
     </channel>
 </rss>

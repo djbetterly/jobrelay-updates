@@ -4,14 +4,14 @@
         <title>JobRelay</title>
         <item>
             <title>2.4</title>
-            <pubDate>Tue, 08 Dec 2026 09:25:09 -0500</pubDate>
-            <sparkle:version>28</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 09:31:59 -0500</pubDate>
+            <sparkle:version>29</sparkle:version>
             <sparkle:shortVersionString>2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Phone API: originals for the iPhone app's Save to Photos</p>
+            <description><![CDATA[<p>Phone page HTTPS, Home Screen app, originals for the iPhone app's Save to Photos</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.4-28/JobRelay-2.4-28.zip" length="2803834" type="application/octet-stream" sparkle:edSignature="05nkQpUzkpco0TmdaNAIpqOnyVKLyoKbofz80PeUBSkyVg/PlVIxV78JfmFOydnl7muA2D2fzsI1rh1fWo9JCg=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.4-29/JobRelay-2.4-29.zip" length="2803841" type="application/octet-stream" sparkle:edSignature="hSeK4Hvj8LZxCm/ZY40awmnL87VHMVCe+IX/fH1Y9AeHtOJ9S9y5tE/Kx3tMOj+Do6d1A3oVNxs8+LH+YBi8Aw=="/>
         </item>
     </channel>
 </rss>

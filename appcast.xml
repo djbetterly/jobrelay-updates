@@ -3,15 +3,15 @@
     <channel>
         <title>JobRelay</title>
         <item>
-            <title>2.9</title>
-            <pubDate>Tue, 15 Dec 2026 14:24:34 -0500</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>2.9</sparkle:shortVersionString>
+            <title>2.10</title>
+            <pubDate>Tue, 15 Dec 2026 14:38:26 -0500</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>Invites can be sent as a file by AirDrop, Mail, Messages or Tailscale, and opened or pasted from the Welcome window. Access requests now work from Macs whose name has an apostrophe (like Dustin’s MacBook Pro).</p>
+            <description><![CDATA[<p>NAS admin page: greyed out on approved people's Macs unless you turn it on for them with the new switch in Manage → People.</p>
 ]]></description>
-            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.9-37/JobRelay-2.9-37.zip" length="2937070" type="application/octet-stream" sparkle:edSignature="MsipZToQ/xL0RMBPkZicl9Njy6RiXvrIc3NmHD3mnN0fXoJ4igoXxc6RgG3tR0PMCH9kGp9Wrbn4Lyg8inC3AA=="/>
+            <enclosure url="https://github.com/djbetterly/jobrelay-updates/releases/download/v2.10-38/JobRelay-2.10-38.zip" length="2959680" type="application/octet-stream" sparkle:edSignature="HIyWVqf6lzUIKyuJNWrvAo6JCHSAWWKnp9mJpZQAoZUXjPbisPNAn1EwOSEz5zaQ/jqHnuAw6c3gceDdxxyqDw=="/>
         </item>
     </channel>
 </rss>
